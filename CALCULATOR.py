@@ -30,7 +30,7 @@ elif select==4:
       print(number1,"/",number2,"=",\
         div(number1,number2))
 elif select==5:
-      print(number1,"+",number2,"=",\
+        print(number1,"+",number2,")","/","2","=",\
         avg(number1,number2))
 else:
       print("invalid entry please try again")
